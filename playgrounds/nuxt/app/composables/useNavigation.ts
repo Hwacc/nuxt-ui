@@ -25,6 +25,7 @@ const components = [
   'content/content-surround',
   'content/content-toc',
   'context-menu',
+  'description',
   'drawer',
   'dropdown-menu',
   'editor',
